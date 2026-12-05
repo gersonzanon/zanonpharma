@@ -1,0 +1,7 @@
+name: zanonpharma_dbt
+version: "0.1.0"
+profile: zanonpharma_dbt
+model-paths: ["models"]
+models:
+  zanonpharma_dbt:
+    +materialized: table

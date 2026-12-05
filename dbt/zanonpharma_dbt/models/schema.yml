@@ -1,0 +1,15 @@
+version: 2
+sources:
+  - name: meta
+    database: zanonpharma
+    schema: meta
+    tables:
+      - name: teste_vendas
+models:
+  - name: teste_receita_regional
+    description: "Receita e unidades por regional e ano (teste do Lab 01)"
+    columns:
+      - name: regional
+        tests: [not_null]
+      - name: ano
+        tests: [not_null]

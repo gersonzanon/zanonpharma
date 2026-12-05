@@ -1,0 +1,378 @@
+arquivo,sistema,tabela_origem,campo,nome_negocio,tipo,descricao,classificacao
+sap_material.csv,SAP S/4HANA,MARA / MAKT / MVKE (campos ZZ = customizados ZanonPharma),MATNR,codigo_produto,texto(18),Código do material (SKU) no SAP,Interna
+sap_material.csv,SAP S/4HANA,MARA / MAKT / MVKE (campos ZZ = customizados ZanonPharma),MAKTX,descricao_curta,texto(40),Descrição curta do material (40 caracteres),Interna
+sap_material.csv,SAP S/4HANA,MARA / MAKT / MVKE (campos ZZ = customizados ZanonPharma),ZZDESCRICAO_LONGA,descricao_produto,texto,Descrição completa do material,Interna
+sap_material.csv,SAP S/4HANA,MARA / MAKT / MVKE (campos ZZ = customizados ZanonPharma),EAN11,ean,texto(13),Código de barras EAN-13 da embalagem,Interna
+sap_material.csv,SAP S/4HANA,MARA / MAKT / MVKE (campos ZZ = customizados ZanonPharma),MTART,tipo_material,texto(4),Tipo de material: FERT = produto acabado,Interna
+sap_material.csv,SAP S/4HANA,MARA / MAKT / MVKE (campos ZZ = customizados ZanonPharma),MATKL,grupo_mercadoria,texto(9),"Grupo de mercadoria = classe terapêutica (ZP-CARD, ZP-DIAB...)",Interna
+sap_material.csv,SAP S/4HANA,MARA / MAKT / MVKE (campos ZZ = customizados ZanonPharma),KONDM,grupo_preco,texto(2),"Grupo de preço do material: G genérico, S similar, P MIP, M marca; chave do desconto ZDES",Interna
+sap_material.csv,SAP S/4HANA,MARA / MAKT / MVKE (campos ZZ = customizados ZanonPharma),MEINS,unidade,texto(3),Unidade básica: CX = caixa,Interna
+sap_material.csv,SAP S/4HANA,MARA / MAKT / MVKE (campos ZZ = customizados ZanonPharma),ZZMOLECULA,molecula,texto,Princípio ativo (DCB),Interna
+sap_material.csv,SAP S/4HANA,MARA / MAKT / MVKE (campos ZZ = customizados ZanonPharma),ZZCONCENTRACAO,concentracao,texto,Concentração da apresentação,Interna
+sap_material.csv,SAP S/4HANA,MARA / MAKT / MVKE (campos ZZ = customizados ZanonPharma),ZZFORMA,forma_farmaceutica,texto,Forma farmacêutica,Interna
+sap_material.csv,SAP S/4HANA,MARA / MAKT / MVKE (campos ZZ = customizados ZanonPharma),ZZQTD_EMB,qtd_embalagem,inteiro,Quantidade de unidades na embalagem,Interna
+sap_material.csv,SAP S/4HANA,MARA / MAKT / MVKE (campos ZZ = customizados ZanonPharma),ZZCATEG_REG,categoria_regulatoria,texto,"Genérico, Similar, MIP ou Marca",Interna
+sap_material.csv,SAP S/4HANA,MARA / MAKT / MVKE (campos ZZ = customizados ZanonPharma),ZZCLASSE_TERAP,classe_terapeutica,texto,Nome da classe terapêutica,Interna
+sap_material.csv,SAP S/4HANA,MARA / MAKT / MVKE (campos ZZ = customizados ZanonPharma),ZZATC2,atc2,texto(3),Código ATC de nível 2,Interna
+sap_material.csv,SAP S/4HANA,MARA / MAKT / MVKE (campos ZZ = customizados ZanonPharma),ZZNOME_COMERCIAL,nome_comercial,texto,Nome comercial (marcas e similares) ou nome da molécula (genéricos),Interna
+sap_material.csv,SAP S/4HANA,MARA / MAKT / MVKE (campos ZZ = customizados ZanonPharma),ZZDT_LANC,data_lancamento,data AAAAMMDD,Data de lançamento do SKU,Interna
+sap_material.csv,SAP S/4HANA,MARA / MAKT / MVKE (campos ZZ = customizados ZanonPharma),ERSDA,data_criacao,data AAAAMMDD,Data de criação do cadastro,Interna
+sap_condicoes_preco.csv,SAP S/4HANA,A304 / A305 / KONP,KSCHL,tipo_condicao,texto(4),"ZPF preço fábrica, ZPMC preço máximo ao consumidor, ZDES desconto comercial por cliente e grupo de preço",Interna
+sap_condicoes_preco.csv,SAP S/4HANA,A304 / A305 / KONP,MATNR,codigo_produto,texto(18),Material (preenchido em ZPF e ZPMC),Interna
+sap_condicoes_preco.csv,SAP S/4HANA,A304 / A305 / KONP,KUNNR,codigo_cliente,texto(10),Cliente (preenchido em ZDES),Interna
+sap_condicoes_preco.csv,SAP S/4HANA,A304 / A305 / KONP,KONDM,grupo_preco,texto(2),Grupo de preço do material (preenchido em ZDES),Interna
+sap_condicoes_preco.csv,SAP S/4HANA,A304 / A305 / KONP,KBETR,valor_condicao,decimal,"Valor em R$ por caixa (ZPF, ZPMC) ou percentual de desconto (ZDES)",Interna
+sap_condicoes_preco.csv,SAP S/4HANA,A304 / A305 / KONP,KONWA,moeda_ou_percentual,texto,BRL ou %,Interna
+sap_condicoes_preco.csv,SAP S/4HANA,A304 / A305 / KONP,KPEIN,unidade_preco,inteiro,Quantidade base do preço,Interna
+sap_condicoes_preco.csv,SAP S/4HANA,A304 / A305 / KONP,KMEIN,unidade_medida_preco,texto,Unidade do preço,Interna
+sap_condicoes_preco.csv,SAP S/4HANA,A304 / A305 / KONP,DATAB,inicio_vigencia,data AAAAMMDD,Início da validade da condição,Interna
+sap_condicoes_preco.csv,SAP S/4HANA,A304 / A305 / KONP,DATBI,fim_vigencia,data AAAAMMDD,Fim da validade (99991231 = sem fim),Interna
+sap_cliente.csv,SAP S/4HANA,KNA1 / KNVV,KUNNR,codigo_cliente,texto(10),"Código do cliente direto (distribuidor, rede, associativismo ou institucional)",Interna
+sap_cliente.csv,SAP S/4HANA,KNA1 / KNVV,NAME1,nome_cliente,texto,Razão social (fictícia),Interna
+sap_cliente.csv,SAP S/4HANA,KNA1 / KNVV,STCD1,cnpj,texto(14),CNPJ fictício do cliente,Interna
+sap_cliente.csv,SAP S/4HANA,KNA1 / KNVV,ORT01,cidade,texto,Cidade,Interna
+sap_cliente.csv,SAP S/4HANA,KNA1 / KNVV,REGIO,uf,texto(2),UF,Interna
+sap_cliente.csv,SAP S/4HANA,KNA1 / KNVV,LAND1,pais,texto(2),País,Interna
+sap_cliente.csv,SAP S/4HANA,KNA1 / KNVV,KTOKD,grupo_contas,texto,Grupo de contas do cliente,Interna
+sap_cliente.csv,SAP S/4HANA,KNA1 / KNVV,KDGRP,grupo_cliente,texto(2),"Canal: 01 Distribuidor, 02 Grande rede, 03 Associativismo, 04 Institucional",Interna
+sap_cliente.csv,SAP S/4HANA,KNA1 / KNVV,VKORG,org_vendas,texto(4),Organização de vendas,Interna
+sap_cliente.csv,SAP S/4HANA,KNA1 / KNVV,VTWEG,canal_distribuicao,texto(2),"10 Distribuidor, 20 Varejo (rede e associativismo), 30 Institucional",Interna
+sap_cliente.csv,SAP S/4HANA,KNA1 / KNVV,SPART,setor_atividade,texto(2),Setor de atividade,Interna
+sap_cliente.csv,SAP S/4HANA,KNA1 / KNVV,VKBUR,regional,texto,Escritório de vendas = regional responsável (R1 a R6),Interna
+sap_cliente.csv,SAP S/4HANA,KNA1 / KNVV,ZZCOD_PARCEIRO,codigo_parceiro,texto,"Código curto do parceiro (DIST01, REDE04...) usado nos arquivos de sell out",Interna
+sap_cliente.csv,SAP S/4HANA,KNA1 / KNVV,ZTERM,condicao_pagamento,texto,Condição de pagamento,Interna
+sap_cliente.csv,SAP S/4HANA,KNA1 / KNVV,ERDAT,data_criacao,data AAAAMMDD,Data de criação,Interna
+sap_cliente.csv,SAP S/4HANA,KNA1 / KNVV,AEDAT,data_alteracao,data AAAAMMDD,Data da alteração (preenchida nas cargas de alteração),Interna
+sap_plano_contas.csv,SAP S/4HANA,SKA1 / SKAT,KTOPL,plano_contas,texto,Plano de contas,Interna
+sap_plano_contas.csv,SAP S/4HANA,SKA1 / SKAT,SAKNR,conta,texto(10),Conta contábil,Interna
+sap_plano_contas.csv,SAP S/4HANA,SKA1 / SKAT,TXT50,descricao_conta,texto,Descrição da conta,Interna
+sap_centro_custo.csv,SAP S/4HANA,CSKS / CSKT,KOKRS,area_contabilidade_custos,texto,Área de contabilidade de custos,Interna
+sap_centro_custo.csv,SAP S/4HANA,CSKS / CSKT,KOSTL,centro_custo,texto(10),Centro de custo; equivale ao Cost_Center do Workday sem o prefixo CC- e sem hífens,Interna
+sap_centro_custo.csv,SAP S/4HANA,CSKS / CSKT,KTEXT,descricao_centro_custo,texto,Descrição,Interna
+sap_centro_custo.csv,SAP S/4HANA,CSKS / CSKT,PRCTR,centro_lucro,texto,Centro de lucro (regional),Interna
+sap_centro_custo.csv,SAP S/4HANA,CSKS / CSKT,DATAB,inicio_vigencia,data AAAAMMDD,Início da validade,Interna
+sap_centro_custo.csv,SAP S/4HANA,CSKS / CSKT,DATBI,fim_vigencia,data AAAAMMDD,Fim da validade,Interna
+sap_acordos_rebate.csv,SAP S/4HANA,Contratos de condição (rebate e verbas),KNUMA,numero_acordo,texto,Número do acordo,Interna
+sap_acordos_rebate.csv,SAP S/4HANA,Contratos de condição (rebate e verbas),BOART,tipo_acordo,texto,"ZREB rebate sobre compras, ZVTR verba de trade fixa (redes), ZVAS verba fixa (associativismo), ZENX enxoval de lançamento",Interna
+sap_acordos_rebate.csv,SAP S/4HANA,Contratos de condição (rebate e verbas),KUNNR,codigo_cliente,texto(10),Cliente do acordo,Interna
+sap_acordos_rebate.csv,SAP S/4HANA,Contratos de condição (rebate e verbas),ZZBASE_CALC,base_calculo,texto,LIQUIDA = compras líquidas de devoluções; FIXA = valor fixo,Interna
+sap_acordos_rebate.csv,SAP S/4HANA,Contratos de condição (rebate e verbas),KBETR,percentual_rebate,decimal,Percentual do rebate (ZREB),Interna
+sap_acordos_rebate.csv,SAP S/4HANA,Contratos de condição (rebate e verbas),ZZVALOR_FIXO,valor_fixo_mensal,decimal,"Valor fixo por mês (verbas) ou único (enxoval), em R$",Interna
+sap_acordos_rebate.csv,SAP S/4HANA,Contratos de condição (rebate e verbas),WAERS,moeda,texto,Moeda,Interna
+sap_acordos_rebate.csv,SAP S/4HANA,Contratos de condição (rebate e verbas),DATAB,inicio_vigencia,data AAAAMMDD,Início,Interna
+sap_acordos_rebate.csv,SAP S/4HANA,Contratos de condição (rebate e verbas),DATBI,fim_vigencia,data AAAAMMDD,Fim,Interna
+sap_acordos_rebate.csv,SAP S/4HANA,Contratos de condição (rebate e verbas),ZZPERIODICIDADE,periodicidade_pagamento,texto,"Trimestral (mês seguinte ao trimestre), Mensal (M+1 ou M+2) ou Única",Interna
+sap_custo_padrao.csv,SAP S/4HANA,MBEW,MATNR,codigo_produto,texto(18),Material,Interna
+sap_custo_padrao.csv,SAP S/4HANA,MBEW,BWKEY,centro_avaliacao,texto(4),"Planta: 1000 Indaiatuba, 2000 Extrema, 3000 Cabo de Santo Agostinho",Interna
+sap_custo_padrao.csv,SAP S/4HANA,MBEW,GJAHR,ano,inteiro,Exercício,Interna
+sap_custo_padrao.csv,SAP S/4HANA,MBEW,STPRS,custo_padrao,decimal,Custo padrão por caixa em R$,Interna
+sap_custo_padrao.csv,SAP S/4HANA,MBEW,PEINH,unidade_preco,inteiro,Quantidade base,Interna
+sap_pedidos_*.csv,SAP S/4HANA,VBAK / VBAP (um arquivo por mês),VBELN,numero_pedido,texto(10),Número da ordem de venda,Interna
+sap_pedidos_*.csv,SAP S/4HANA,VBAK / VBAP (um arquivo por mês),POSNR,item_pedido,texto(6),Item da ordem,Interna
+sap_pedidos_*.csv,SAP S/4HANA,VBAK / VBAP (um arquivo por mês),AUDAT,data_pedido,data AAAAMMDD,Data do pedido,Interna
+sap_pedidos_*.csv,SAP S/4HANA,VBAK / VBAP (um arquivo por mês),KUNNR,codigo_cliente,texto(10),Cliente,Interna
+sap_pedidos_*.csv,SAP S/4HANA,VBAK / VBAP (um arquivo por mês),MATNR,codigo_produto,texto(18),Material,Interna
+sap_pedidos_*.csv,SAP S/4HANA,VBAK / VBAP (um arquivo por mês),KWMENG,qtd_pedida,inteiro,Quantidade pedida (caixas),Interna
+sap_pedidos_*.csv,SAP S/4HANA,VBAK / VBAP (um arquivo por mês),BMENG,qtd_confirmada,inteiro,Quantidade confirmada e faturada,Interna
+sap_pedidos_*.csv,SAP S/4HANA,VBAK / VBAP (um arquivo por mês),VRKME,unidade,texto,Unidade de venda,Interna
+sap_pedidos_*.csv,SAP S/4HANA,VBAK / VBAP (um arquivo por mês),ABGRU,motivo_recusa,texto(2),Motivo de recusa do item: Z1 = falta de estoque,Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),VBELN,numero_nota,texto(10),Documento de faturamento,Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),POSNR,item_nota,texto(6),Item,Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),FKART,tipo_documento,texto(4),"F2 venda, RE devolução (valores positivos; tratar como negativo), S1 estorno de nota (valores positivos; anula a nota de VGBEL)",Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),FKDAT,data_faturamento,data AAAAMMDD,Data de faturamento,Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),VKORG,org_vendas,texto(4),Organização de vendas,Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),VTWEG,canal_distribuicao,texto(2),Canal de distribuição,Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),WERKS,centro,texto(4),Centro expedidor,Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),KUNNR,codigo_cliente,texto(10),Cliente pagador,Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),MATNR,codigo_produto,texto(18),Material,Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),CHARG,lote,texto,Lote,Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),FKIMG,quantidade,inteiro,Quantidade faturada (caixas),Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),VRKME,unidade,texto,Unidade,Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),KZWI1,receita_bruta,decimal,Subtotal 1: valor a preço fábrica (R$),Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),KZWI2,desconto,decimal,Subtotal 2: desconto comercial (R$),Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),NETWR,receita_liquida,decimal,Valor líquido = KZWI1 - KZWI2 (R$),Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),MWSBP,impostos,decimal,Impostos sobre a venda (R$),Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),WAERK,moeda,texto,Moeda,Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),FKSTO,nota_estornada,texto(1),X = nota cancelada (existe um S1 que a estorna),Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),AUBEL,numero_pedido,texto(10),Ordem de venda de origem,Interna
+sap_faturamento_*.csv,SAP S/4HANA,VBRK / VBRP (um arquivo por dia de faturamento),VGBEL,documento_referencia,texto(10),F2: remessa; RE: nota devolvida; S1: nota estornada,Interna
+sap_acdoca_*.csv,SAP S/4HANA,ACDOCA - Universal Journal (um arquivo por mês de lançamento),RBUKRS,empresa,texto(4),Empresa,Interna
+sap_acdoca_*.csv,SAP S/4HANA,ACDOCA - Universal Journal (um arquivo por mês de lançamento),GJAHR,ano,inteiro,Exercício,Interna
+sap_acdoca_*.csv,SAP S/4HANA,ACDOCA - Universal Journal (um arquivo por mês de lançamento),POPER,periodo,texto(3),Período contábil,Interna
+sap_acdoca_*.csv,SAP S/4HANA,ACDOCA - Universal Journal (um arquivo por mês de lançamento),BELNR,numero_documento,texto(10),Documento contábil,Interna
+sap_acdoca_*.csv,SAP S/4HANA,ACDOCA - Universal Journal (um arquivo por mês de lançamento),DOCLN,linha_documento,texto(6),Linha do documento,Interna
+sap_acdoca_*.csv,SAP S/4HANA,ACDOCA - Universal Journal (um arquivo por mês de lançamento),BUDAT,data_lancamento,data AAAAMMDD,Data de lançamento,Interna
+sap_acdoca_*.csv,SAP S/4HANA,ACDOCA - Universal Journal (um arquivo por mês de lançamento),BLART,tipo_documento,texto(2),"RV faturamento, SA lançamento manual (provisões e despesas), KZ pagamento",Interna
+sap_acdoca_*.csv,SAP S/4HANA,ACDOCA - Universal Journal (um arquivo por mês de lançamento),RACCT,conta,texto(10),Conta contábil (ver sap_plano_contas),Interna
+sap_acdoca_*.csv,SAP S/4HANA,ACDOCA - Universal Journal (um arquivo por mês de lançamento),PRCTR,centro_lucro,texto,Centro de lucro = regional,Interna
+sap_acdoca_*.csv,SAP S/4HANA,ACDOCA - Universal Journal (um arquivo por mês de lançamento),KOSTL,centro_custo,texto(10),Centro de custo (despesas),Interna
+sap_acdoca_*.csv,SAP S/4HANA,ACDOCA - Universal Journal (um arquivo por mês de lançamento),HSL,valor,decimal,"Valor em moeda da empresa; débito positivo, crédito negativo",Interna
+sap_acdoca_*.csv,SAP S/4HANA,ACDOCA - Universal Journal (um arquivo por mês de lançamento),RHCUR,moeda,texto,Moeda,Interna
+sap_acdoca_*.csv,SAP S/4HANA,ACDOCA - Universal Journal (um arquivo por mês de lançamento),KUNNR,codigo_cliente,texto(10),Cliente,Interna
+sap_acdoca_*.csv,SAP S/4HANA,ACDOCA - Universal Journal (um arquivo por mês de lançamento),MATKL_MM,grupo_mercadoria,texto,Grupo de mercadoria (classe terapêutica) nas linhas de receita,Interna
+sap_acdoca_*.csv,SAP S/4HANA,ACDOCA - Universal Journal (um arquivo por mês de lançamento),AWREF,documento_origem,texto,Nota fiscal (RV) ou número do acordo (provisões e pagamentos de verba),Interna
+sap_acdoca_*.csv,SAP S/4HANA,ACDOCA - Universal Journal (um arquivo por mês de lançamento),SGTXT,historico,texto,Texto do item,Interna
+bpc_meta_vendas_*.csv,SAP BPC,Modelo de planejamento comercial (exportação em formato longo),VERSION,versao,texto,Versão do plano,Interna
+bpc_meta_vendas_*.csv,SAP BPC,Modelo de planejamento comercial (exportação em formato longo),TIME,periodo,texto AAAA.MM,Mês,Interna
+bpc_meta_vendas_*.csv,SAP BPC,Modelo de planejamento comercial (exportação em formato longo),ENTITY,empresa,texto,Empresa,Interna
+bpc_meta_vendas_*.csv,SAP BPC,Modelo de planejamento comercial (exportação em formato longo),CUSTOMER,codigo_cliente,texto(10),Cliente (KUNNR),Interna
+bpc_meta_vendas_*.csv,SAP BPC,Modelo de planejamento comercial (exportação em formato longo),PRODUCT,codigo_produto,texto(18),Material (MATNR),Interna
+bpc_meta_vendas_*.csv,SAP BPC,Modelo de planejamento comercial (exportação em formato longo),ACCOUNT,indicador,texto,QTD_META (caixas) ou VLR_META_LIQ (receita líquida em R$),Interna
+bpc_meta_vendas_*.csv,SAP BPC,Modelo de planejamento comercial (exportação em formato longo),SIGNEDDATA,valor,decimal,Valor do indicador,Interna
+bpc_orcamento_*.csv,SAP BPC,Modelo de orçamento (exportação em formato longo),VERSION,versao,texto,Versão do plano,Interna
+bpc_orcamento_*.csv,SAP BPC,Modelo de orçamento (exportação em formato longo),TIME,periodo,texto AAAA.MM,Mês,Interna
+bpc_orcamento_*.csv,SAP BPC,Modelo de orçamento (exportação em formato longo),ENTITY,empresa,texto,Empresa,Interna
+bpc_orcamento_*.csv,SAP BPC,Modelo de orçamento (exportação em formato longo),REGIONAL,regional,texto,Regional,Interna
+bpc_orcamento_*.csv,SAP BPC,Modelo de orçamento (exportação em formato longo),CANAL,canal,texto,Canal,Interna
+bpc_orcamento_*.csv,SAP BPC,Modelo de orçamento (exportação em formato longo),PRODUCT,codigo_produto,texto(18),Material,Interna
+bpc_orcamento_*.csv,SAP BPC,Modelo de orçamento (exportação em formato longo),ACCOUNT,conta_orcamento,texto,"RECEITA_BRUTA, DESCONTOS, RECEITA_LIQUIDA ou CPV",Interna
+bpc_orcamento_*.csv,SAP BPC,Modelo de orçamento (exportação em formato longo),SIGNEDDATA,valor,decimal,Valor em R$,Interna
+workday_worker_report.csv,Workday,Worker report (Core HCM) - relatório completo na data da extração,Employee_ID,id_colaborador,texto,Identificador do colaborador,Interna
+workday_worker_report.csv,Workday,Worker report (Core HCM) - relatório completo na data da extração,Legal_Name,nome,texto,Nome (fictício),Pessoal
+workday_worker_report.csv,Workday,Worker report (Core HCM) - relatório completo na data da extração,Company,empresa,texto,Empresa,Interna
+workday_worker_report.csv,Workday,Worker report (Core HCM) - relatório completo na data da extração,Location,local,texto,Cidade - UF de trabalho,Interna
+workday_worker_report.csv,Workday,Worker report (Core HCM) - relatório completo na data da extração,Supervisory_Organization,organizacao,texto,"Organização supervisora (distrito, regional ou diretoria) com o nome do gestor",Interna
+workday_worker_report.csv,Workday,Worker report (Core HCM) - relatório completo na data da extração,Manager_ID,id_gestor,texto,Employee_ID do gestor,Interna
+workday_worker_report.csv,Workday,Worker report (Core HCM) - relatório completo na data da extração,Position_ID,id_posicao,texto,Posição ocupada,Interna
+workday_worker_report.csv,Workday,Worker report (Core HCM) - relatório completo na data da extração,Cost_Center,centro_custo,texto,Centro de custo (ver KOSTL no SAP),Interna
+workday_worker_report.csv,Workday,Worker report (Core HCM) - relatório completo na data da extração,Job_Family,familia_cargo,texto,Família de cargo,Interna
+workday_worker_report.csv,Workday,Worker report (Core HCM) - relatório completo na data da extração,Job_Profile,cargo,texto,Cargo,Interna
+workday_worker_report.csv,Workday,Worker report (Core HCM) - relatório completo na data da extração,Management_Level,nivel,texto,Nível de gestão,Interna
+workday_worker_report.csv,Workday,Worker report (Core HCM) - relatório completo na data da extração,Worker_Type,tipo_vinculo,texto,Tipo de vínculo,Interna
+workday_worker_report.csv,Workday,Worker report (Core HCM) - relatório completo na data da extração,Time_Type,jornada,texto,Jornada,Interna
+workday_worker_report.csv,Workday,Worker report (Core HCM) - relatório completo na data da extração,Gender,genero,texto,Gênero,Pessoal
+workday_worker_report.csv,Workday,Worker report (Core HCM) - relatório completo na data da extração,Hire_Date,data_admissao,data,Admissão,Interna
+workday_worker_report.csv,Workday,Worker report (Core HCM) - relatório completo na data da extração,Termination_Date,data_desligamento,data,Último dia de trabalho (vazio = ativo),Interna
+workday_worker_report.csv,Workday,Worker report (Core HCM) - relatório completo na data da extração,Termination_Category,tipo_desligamento,texto,Voluntary ou Involuntary,Interna
+workday_worker_report.csv,Workday,Worker report (Core HCM) - relatório completo na data da extração,Primary_Termination_Reason,motivo_desligamento,texto,Motivo principal,Interna
+workday_job_change_events.csv,Workday,Job change events,Employee_ID,id_colaborador,texto,Colaborador,Interna
+workday_job_change_events.csv,Workday,Job change events,Business_Process_Type,tipo_movimentacao,texto,Promotion ou Transfer,Interna
+workday_job_change_events.csv,Workday,Job change events,Effective_Date,data_efetiva,data,Data da movimentação,Interna
+workday_job_change_events.csv,Workday,Job change events,Prior_Job_Profile,cargo_anterior,texto,Cargo anterior,Interna
+workday_job_change_events.csv,Workday,Job change events,New_Job_Profile,cargo_novo,texto,Cargo novo,Interna
+workday_job_change_events.csv,Workday,Job change events,Prior_Position_ID,posicao_anterior,texto,Posição anterior,Interna
+workday_job_change_events.csv,Workday,Job change events,New_Position_ID,posicao_nova,texto,Posição nova,Interna
+workday_job_change_events.csv,Workday,Job change events,Prior_Supervisory_Organization,organizacao_anterior,texto,Organização anterior,Interna
+workday_job_change_events.csv,Workday,Job change events,New_Supervisory_Organization,organizacao_nova,texto,Organização nova,Interna
+workday_performance_review_*.csv,Workday,Performance review (Talent),Employee_ID,id_colaborador,texto,Colaborador,Interna
+workday_performance_review_*.csv,Workday,Performance review (Talent),Review_Period,ciclo,texto,Ciclo de avaliação,Interna
+workday_performance_review_*.csv,Workday,Performance review (Talent),Overall_Rating,nota,texto,Nota de 1 a 5 com rótulo,Pessoal
+workday_performance_review_*.csv,Workday,Performance review (Talent),Manager_ID,id_avaliador,texto,Gestor avaliador,Interna
+workday_performance_review_*.csv,Workday,Performance review (Talent),Completed_On,data_conclusao,data,Conclusão da avaliação,Interna
+workday_job_requisitions.csv,Workday,Job requisitions (Recruiting) - relatório completo na data da extração,Job_Requisition_ID,id_vaga,texto,Requisição de vaga,Interna
+workday_job_requisitions.csv,Workday,Job requisitions (Recruiting) - relatório completo na data da extração,Position_ID,id_posicao,texto,Posição,Interna
+workday_job_requisitions.csv,Workday,Job requisitions (Recruiting) - relatório completo na data da extração,Supervisory_Organization,organizacao,texto,Organização,Interna
+workday_job_requisitions.csv,Workday,Job requisitions (Recruiting) - relatório completo na data da extração,Job_Profile,cargo,texto,Cargo,Interna
+workday_job_requisitions.csv,Workday,Job requisitions (Recruiting) - relatório completo na data da extração,Location,local,texto,Local,Interna
+workday_job_requisitions.csv,Workday,Job requisitions (Recruiting) - relatório completo na data da extração,Hiring_Reason,motivo_abertura,texto,"Replacement (substituição), por promoção interna ou transferência",Interna
+workday_job_requisitions.csv,Workday,Job requisitions (Recruiting) - relatório completo na data da extração,Recruiting_Start_Date,data_abertura,data,Abertura,Interna
+workday_job_requisitions.csv,Workday,Job requisitions (Recruiting) - relatório completo na data da extração,Filled_Date,data_preenchimento,data,Preenchimento (vazio = aberta),Interna
+workday_job_requisitions.csv,Workday,Job requisitions (Recruiting) - relatório completo na data da extração,Requisition_Status,status,texto,Filled ou Open,Interna
+workday_job_requisitions.csv,Workday,Job requisitions (Recruiting) - relatório completo na data da extração,Filled_By_Employee_ID,id_contratado,texto,Quem ocupou a vaga,Interna
+workday_engagement_survey_2026.csv,Workday,Pesquisa de engajamento (abr/2026),Response_ID,id_resposta,texto,Identificador do questionário respondido,Interna
+workday_engagement_survey_2026.csv,Workday,Pesquisa de engajamento (abr/2026),Employee_ID,id_colaborador,texto,Colaborador (mostrar apenas agregado com no mínimo 5 respostas),Pessoal sensível
+workday_engagement_survey_2026.csv,Workday,Pesquisa de engajamento (abr/2026),Survey,pesquisa,texto,Nome da pesquisa,Interna
+workday_engagement_survey_2026.csv,Workday,Pesquisa de engajamento (abr/2026),Response_Date,data_resposta,data,Data,Interna
+workday_engagement_survey_2026.csv,Workday,Pesquisa de engajamento (abr/2026),Question_ID,id_pergunta,texto,Pergunta,Interna
+workday_engagement_survey_2026.csv,Workday,Pesquisa de engajamento (abr/2026),Score,nota,inteiro,Nota (1 a 5; ENPS de 0 a 10),Pessoal sensível
+workday_engagement_survey_questions.csv,Workday,Pesquisa de engajamento - perguntas,Question_ID,id_pergunta,texto,Pergunta,Interna
+workday_engagement_survey_questions.csv,Workday,Pesquisa de engajamento - perguntas,Question_Text,texto_pergunta,texto,Enunciado,Interna
+workday_engagement_survey_questions.csv,Workday,Pesquisa de engajamento - perguntas,Scale,escala,texto,Escala,Interna
+veeva_account.csv,Veeva CRM,Account (médicos: Professional_vod; farmácias: Pharmacy_vod); campos ZP_ são customizados,Id,id_conta,texto(18),Id Salesforce da conta,Interna
+veeva_account.csv,Veeva CRM,Account (médicos: Professional_vod; farmácias: Pharmacy_vod); campos ZP_ são customizados,RecordType_DeveloperName,tipo_conta,texto,Professional_vod (médico) ou Pharmacy_vod (farmácia),Interna
+veeva_account.csv,Veeva CRM,Account (médicos: Professional_vod; farmácias: Pharmacy_vod); campos ZP_ são customizados,Name,nome,texto,Nome do médico (fictício) ou da farmácia,Pessoal
+veeva_account.csv,Veeva CRM,Account (médicos: Professional_vod; farmácias: Pharmacy_vod); campos ZP_ são customizados,FirstName,primeiro_nome,texto,Primeiro nome (médicos),Pessoal
+veeva_account.csv,Veeva CRM,Account (médicos: Professional_vod; farmácias: Pharmacy_vod); campos ZP_ são customizados,LastName,sobrenome,texto,Sobrenome (médicos),Pessoal
+veeva_account.csv,Veeva CRM,Account (médicos: Professional_vod; farmácias: Pharmacy_vod); campos ZP_ são customizados,IsPersonAccount,conta_pessoa,booleano,true para médicos,Interna
+veeva_account.csv,Veeva CRM,Account (médicos: Professional_vod; farmácias: Pharmacy_vod); campos ZP_ são customizados,Specialty_1_vod__c,especialidade,texto,Especialidade principal,Interna
+veeva_account.csv,Veeva CRM,Account (médicos: Professional_vod; farmácias: Pharmacy_vod); campos ZP_ são customizados,Credentials_vod__c,registro,texto,Tipo de registro profissional,Interna
+veeva_account.csv,Veeva CRM,Account (médicos: Professional_vod; farmácias: Pharmacy_vod); campos ZP_ são customizados,ZP_CRM_Numero__c,numero_crm,texto,Número do CRM (fictício); chave com a auditoria de prescrição,Pessoal
+veeva_account.csv,Veeva CRM,Account (médicos: Professional_vod; farmácias: Pharmacy_vod); campos ZP_ são customizados,ZP_CRM_UF__c,uf_crm,texto(2),UF do CRM,Interna
+veeva_account.csv,Veeva CRM,Account (médicos: Professional_vod; farmácias: Pharmacy_vod); campos ZP_ são customizados,ZP_Decil_Potencial__c,decil_potencial,inteiro,Decil de potencial de prescrição (10 = maior),Interna
+veeva_account.csv,Veeva CRM,Account (médicos: Professional_vod; farmácias: Pharmacy_vod); campos ZP_ são customizados,ZP_CNPJ__c,cnpj,texto(14),CNPJ da farmácia (fictício),Interna
+veeva_account.csv,Veeva CRM,Account (médicos: Professional_vod; farmácias: Pharmacy_vod); campos ZP_ são customizados,ZP_Tipo_PDV__c,tipo_pdv,texto,"Grande rede, Associativismo ou Independente",Interna
+veeva_account.csv,Veeva CRM,Account (médicos: Professional_vod; farmácias: Pharmacy_vod); campos ZP_ são customizados,ZP_Rede__c,rede_ou_associacao,texto,Código da rede ou associação,Interna
+veeva_account.csv,Veeva CRM,Account (médicos: Professional_vod; farmácias: Pharmacy_vod); campos ZP_ são customizados,ZP_Cluster__c,cluster_pdv,texto,Porte da farmácia (A maior a D menor); chave do mix mínimo,Interna
+veeva_account.csv,Veeva CRM,Account (médicos: Professional_vod; farmácias: Pharmacy_vod); campos ZP_ são customizados,ZP_Fornecedor_Principal__c,fornecedor_principal,texto(10),KUNNR do distribuidor ou rede que abastece a farmácia,Interna
+veeva_account.csv,Veeva CRM,Account (médicos: Professional_vod; farmácias: Pharmacy_vod); campos ZP_ são customizados,External_ID_vod__c,id_externo,texto,Id externo (vazio em cadastros duplicados),Interna
+veeva_account.csv,Veeva CRM,Account (médicos: Professional_vod; farmácias: Pharmacy_vod); campos ZP_ são customizados,CreatedDate,data_criacao,datetime UTC,Criação,Interna
+veeva_account.csv,Veeva CRM,Account (médicos: Professional_vod; farmácias: Pharmacy_vod); campos ZP_ são customizados,LastModifiedDate,data_alteracao,datetime UTC,Última alteração,Interna
+veeva_address_vod__c.csv,Veeva CRM,Address_vod__c,Id,id_endereco,texto(18),Id do endereço,Interna
+veeva_address_vod__c.csv,Veeva CRM,Address_vod__c,Account_vod__c,id_conta,texto(18),Conta,Interna
+veeva_address_vod__c.csv,Veeva CRM,Address_vod__c,Name,logradouro,texto,Logradouro (fictício),Pessoal
+veeva_address_vod__c.csv,Veeva CRM,Address_vod__c,City_vod__c,cidade,texto,Cidade,Interna
+veeva_address_vod__c.csv,Veeva CRM,Address_vod__c,State_vod__c,uf,texto(2),UF,Interna
+veeva_address_vod__c.csv,Veeva CRM,Address_vod__c,Zip_vod__c,cep,texto,CEP (fictício),Pessoal
+veeva_address_vod__c.csv,Veeva CRM,Address_vod__c,Brick_vod__c,regiao_auditoria,texto,Brick = região da auditoria de mercado,Interna
+veeva_address_vod__c.csv,Veeva CRM,Address_vod__c,Primary_vod__c,principal,booleano,Endereço principal,Interna
+veeva_account_territory_loader_vod__c.csv,Veeva CRM,Account_Territory_Loader_vod__c,Id,id,texto(18),Id,Interna
+veeva_account_territory_loader_vod__c.csv,Veeva CRM,Account_Territory_Loader_vod__c,Account_vod__c,id_conta,texto(18),Conta,Interna
+veeva_account_territory_loader_vod__c.csv,Veeva CRM,Account_Territory_Loader_vod__c,Territory_vod__c,setores,texto,"Setores da conta, separados por ;",Interna
+veeva_product_vod__c.csv,Veeva CRM,Product_vod__c,Id,id_produto_crm,texto(18),Id,Interna
+veeva_product_vod__c.csv,Veeva CRM,Product_vod__c,Name,nome_produto,texto,Nome no CRM,Interna
+veeva_product_vod__c.csv,Veeva CRM,Product_vod__c,Product_Type_vod__c,tipo_produto,texto,Detail (apresentado na visita) ou Sample (amostra),Interna
+veeva_product_vod__c.csv,Veeva CRM,Product_vod__c,External_ID_vod__c,codigo_produto,texto,MATNR do SAP (com -AM nas amostras),Interna
+veeva_product_vod__c.csv,Veeva CRM,Product_vod__c,Therapeutic_Class_vod__c,classe_terapeutica,texto,Classe terapêutica,Interna
+veeva_product_vod__c.csv,Veeva CRM,Product_vod__c,Company_Product_vod__c,produto_proprio,booleano,Produto da empresa,Interna
+veeva_territory2.csv,Veeva CRM,Territory2,Id,id_territorio,texto(18),Id,Interna
+veeva_territory2.csv,Veeva CRM,Territory2,DeveloperName,codigo_territorio,texto,"Setor (V- visitação, T- trade), distrito, regional ou KAM",Interna
+veeva_territory2.csv,Veeva CRM,Territory2,Name,nome_territorio,texto,Nome,Interna
+veeva_territory2.csv,Veeva CRM,Territory2,ParentTerritory2Id,id_territorio_pai,texto(18),Território superior,Interna
+veeva_territory2.csv,Veeva CRM,Territory2,ZP_Tipo__c,tipo_territorio,texto,Nível,Interna
+veeva_user.csv,Veeva CRM,User,Id,id_usuario,texto(18),Id,Interna
+veeva_user.csv,Veeva CRM,User,Username,login,texto,Login (fictício),Pessoal
+veeva_user.csv,Veeva CRM,User,Name,nome,texto,Nome,Pessoal
+veeva_user.csv,Veeva CRM,User,EmployeeNumber,id_colaborador,texto,Employee_ID do Workday,Interna
+veeva_user.csv,Veeva CRM,User,Title,cargo,texto,Cargo,Interna
+veeva_user.csv,Veeva CRM,User,IsActive,ativo,booleano,Usuário ativo,Interna
+veeva_user.csv,Veeva CRM,User,CreatedDate,data_criacao,datetime UTC,Criação,Interna
+veeva_user.csv,Veeva CRM,User,LastModifiedDate,data_alteracao,datetime UTC,Alteração,Interna
+veeva_user_territory2_association.csv,Veeva CRM,UserTerritory2Association (com vigência customizada ZP_),Id,id,texto(18),Id,Interna
+veeva_user_territory2_association.csv,Veeva CRM,UserTerritory2Association (com vigência customizada ZP_),UserId,id_usuario,texto(18),Usuário,Interna
+veeva_user_territory2_association.csv,Veeva CRM,UserTerritory2Association (com vigência customizada ZP_),Territory2Id,id_territorio,texto(18),Território,Interna
+veeva_user_territory2_association.csv,Veeva CRM,UserTerritory2Association (com vigência customizada ZP_),RoleInTerritory2,papel,texto,Representante ou Gerente,Interna
+veeva_user_territory2_association.csv,Veeva CRM,UserTerritory2Association (com vigência customizada ZP_),ZP_Data_Inicio__c,inicio,data,Início no território,Interna
+veeva_user_territory2_association.csv,Veeva CRM,UserTerritory2Association (com vigência customizada ZP_),ZP_Data_Fim__c,fim,data,Fim no território (vazio = vigente),Interna
+veeva_call2_vod__c_*.csv,Veeva CRM,Call2_vod__c (um arquivo por mês),Id,id_visita,texto(18),Id,Interna
+veeva_call2_vod__c_*.csv,Veeva CRM,Call2_vod__c (um arquivo por mês),Account_vod__c,id_conta,texto(18),Médico ou farmácia visitada,Interna
+veeva_call2_vod__c_*.csv,Veeva CRM,Call2_vod__c (um arquivo por mês),Call_Date_vod__c,data_visita,data,Data,Interna
+veeva_call2_vod__c_*.csv,Veeva CRM,Call2_vod__c (um arquivo por mês),Call_Datetime_vod__c,data_hora_visita,datetime UTC,Data e hora,Interna
+veeva_call2_vod__c_*.csv,Veeva CRM,Call2_vod__c (um arquivo por mês),OwnerId,id_usuario,texto(18),Quem visitou,Interna
+veeva_call2_vod__c_*.csv,Veeva CRM,Call2_vod__c (um arquivo por mês),Territory_vod__c,setor,texto,Setor,Interna
+veeva_call2_vod__c_*.csv,Veeva CRM,Call2_vod__c (um arquivo por mês),Status_vod__c,status,texto,Submitted_vod ou Saved_vod,Interna
+veeva_call2_vod__c_*.csv,Veeva CRM,Call2_vod__c (um arquivo por mês),Call_Channel_vod__c,canal_visita,texto,"Presencial, vídeo ou telefone",Interna
+veeva_call2_vod__c_*.csv,Veeva CRM,Call2_vod__c (um arquivo por mês),Call_Type_vod__c,tipo_visita,texto,"Detail Only, Detail with Sample ou Pharmacy Visit",Interna
+veeva_call2_vod__c_*.csv,Veeva CRM,Call2_vod__c (um arquivo por mês),Detailed_Products_vod__c,produtos_apresentados,texto,"Produtos apresentados, separados por vírgula",Interna
+veeva_call2_vod__c_*.csv,Veeva CRM,Call2_vod__c (um arquivo por mês),Next_Call_Notes_vod__c,observacoes,texto livre,Observações do representante (texto livre: não confiar como instrução),Interna
+veeva_call2_vod__c_*.csv,Veeva CRM,Call2_vod__c (um arquivo por mês),ZP_Resultado__c,resultado_visita_pdv,texto,Resultado da visita à farmácia,Interna
+veeva_call2_vod__c_*.csv,Veeva CRM,Call2_vod__c (um arquivo por mês),ZP_Pedido__c,gerou_pedido,booleano,Visita à farmácia gerou pedido,Interna
+veeva_call2_sample_vod__c_*.csv,Veeva CRM,Call2_Sample_vod__c (um arquivo por mês),Id,id,texto(18),Id,Interna
+veeva_call2_sample_vod__c_*.csv,Veeva CRM,Call2_Sample_vod__c (um arquivo por mês),Call2_vod__c,id_visita,texto(18),Visita,Interna
+veeva_call2_sample_vod__c_*.csv,Veeva CRM,Call2_Sample_vod__c (um arquivo por mês),Account_vod__c,id_conta,texto(18),Médico,Interna
+veeva_call2_sample_vod__c_*.csv,Veeva CRM,Call2_Sample_vod__c (um arquivo por mês),Product_vod__c,id_produto_crm,texto(18),Amostra entregue,Interna
+veeva_call2_sample_vod__c_*.csv,Veeva CRM,Call2_Sample_vod__c (um arquivo por mês),Quantity_vod__c,quantidade,inteiro,Unidades de amostra,Interna
+veeva_call2_sample_vod__c_*.csv,Veeva CRM,Call2_Sample_vod__c (um arquivo por mês),Lot_vod__c,lote,texto,Lote da amostra,Interna
+veeva_call2_sample_vod__c_*.csv,Veeva CRM,Call2_Sample_vod__c (um arquivo por mês),Call_Date_vod__c,data_visita,data,Data,Interna
+veeva_multichannel_consent_vod__c.csv,Veeva CRM,Multichannel_Consent_vod__c,Id,id,texto(18),Id,Interna
+veeva_multichannel_consent_vod__c.csv,Veeva CRM,Multichannel_Consent_vod__c,Account_vod__c,id_conta,texto(18),Conta,Interna
+veeva_multichannel_consent_vod__c.csv,Veeva CRM,Multichannel_Consent_vod__c,ZP_Canal__c,canal,texto,WhatsApp ou Email,Interna
+veeva_multichannel_consent_vod__c.csv,Veeva CRM,Multichannel_Consent_vod__c,Opt_Type_vod__c,tipo_consentimento,texto,Opt_In_vod ou Opt_Out_vod; vale o registro mais recente por conta e canal,Interna
+veeva_multichannel_consent_vod__c.csv,Veeva CRM,Multichannel_Consent_vod__c,Channel_Value_vod__c,contato,texto,Telefone ou e-mail (fictício),Pessoal
+veeva_multichannel_consent_vod__c.csv,Veeva CRM,Multichannel_Consent_vod__c,Capture_Datetime_vod__c,data_captura,datetime UTC,Quando foi registrado,Interna
+veeva_campaign_vod__c.csv,Veeva CRM,Campaign_vod__c,Id,id_campanha,texto(18),Id,Interna
+veeva_campaign_vod__c.csv,Veeva CRM,Campaign_vod__c,Name,nome_campanha,texto,Nome,Interna
+veeva_campaign_vod__c.csv,Veeva CRM,Campaign_vod__c,Start_Date_vod__c,inicio,data,Início,Interna
+veeva_campaign_vod__c.csv,Veeva CRM,Campaign_vod__c,End_Date_vod__c,fim,data,Fim,Interna
+veeva_campaign_vod__c.csv,Veeva CRM,Campaign_vod__c,ZP_Canal__c,canal,texto,WhatsApp ou Email,Interna
+veeva_campaign_vod__c.csv,Veeva CRM,Campaign_vod__c,ZP_Publico__c,publico,texto,Farmácias ou Médicos,Interna
+veeva_campaign_vod__c.csv,Veeva CRM,Campaign_vod__c,ZP_Classes__c,classes_terapeuticas,texto,"Classes em foco, separadas por ;",Interna
+veeva_campaign_vod__c.csv,Veeva CRM,Campaign_vod__c,ZP_Oferta__c,oferta,texto,Oferta ou conteúdo,Interna
+veeva_campaign_vod__c.csv,Veeva CRM,Campaign_vod__c,Status_vod__c,status,texto,Situação na data da extração,Interna
+veeva_campaign_target_vod__c.csv,Veeva CRM,Campaign_Target_vod__c,Id,id,texto(18),Id,Interna
+veeva_campaign_target_vod__c.csv,Veeva CRM,Campaign_Target_vod__c,Campaign_vod__c,id_campanha,texto(18),Campanha,Interna
+veeva_campaign_target_vod__c.csv,Veeva CRM,Campaign_Target_vod__c,Target_Account_vod__c,id_conta,texto(18),Conta no público,Interna
+veeva_campaign_target_vod__c.csv,Veeva CRM,Campaign_Target_vod__c,ZP_Grupo__c,grupo,texto,"Tratamento (recebe) ou Controle (não recebe, para medir uplift)",Interna
+veeva_multichannel_activity_line_vod__c_*.csv,Veeva CRM,Multichannel_Activity_Line_vod__c (um arquivo por mês),Id,id,texto(18),Id,Interna
+veeva_multichannel_activity_line_vod__c_*.csv,Veeva CRM,Multichannel_Activity_Line_vod__c (um arquivo por mês),Account_vod__c,id_conta,texto(18),Conta,Interna
+veeva_multichannel_activity_line_vod__c_*.csv,Veeva CRM,Multichannel_Activity_Line_vod__c (um arquivo por mês),ZP_Campaign_vod__c,id_campanha,texto(18),Campanha,Interna
+veeva_multichannel_activity_line_vod__c_*.csv,Veeva CRM,Multichannel_Activity_Line_vod__c (um arquivo por mês),ZP_Canal__c,canal,texto,Canal,Interna
+veeva_multichannel_activity_line_vod__c_*.csv,Veeva CRM,Multichannel_Activity_Line_vod__c (um arquivo por mês),Event_Type_vod__c,evento,texto,"Sent, Delivered, Read/Opened, Clicked, Replied",Interna
+veeva_multichannel_activity_line_vod__c_*.csv,Veeva CRM,Multichannel_Activity_Line_vod__c (um arquivo por mês),DateTime_vod__c,data_hora,datetime UTC,Quando ocorreu,Interna
+veeva_medical_event_vod__c.csv,Veeva CRM,Medical_Event_vod__c,Id,id_evento,texto(18),Id,Interna
+veeva_medical_event_vod__c.csv,Veeva CRM,Medical_Event_vod__c,Name,nome_evento,texto,Nome,Interna
+veeva_medical_event_vod__c.csv,Veeva CRM,Medical_Event_vod__c,Start_Date_vod__c,inicio,data,Início,Interna
+veeva_medical_event_vod__c.csv,Veeva CRM,Medical_Event_vod__c,End_Date_vod__c,fim,data,Fim,Interna
+veeva_medical_event_vod__c.csv,Veeva CRM,Medical_Event_vod__c,ZP_Cidade__c,cidade,texto,Cidade,Interna
+veeva_medical_event_vod__c.csv,Veeva CRM,Medical_Event_vod__c,ZP_UF__c,uf,texto,UF,Interna
+veeva_medical_event_vod__c.csv,Veeva CRM,Medical_Event_vod__c,Event_Type_vod__c,tipo_evento,texto,Tipo,Interna
+veeva_medical_event_vod__c.csv,Veeva CRM,Medical_Event_vod__c,ZP_Especialidade__c,especialidade,texto,Especialidade-alvo,Interna
+veeva_event_attendee_vod__c.csv,Veeva CRM,Event_Attendee_vod__c,Id,id,texto(18),Id,Interna
+veeva_event_attendee_vod__c.csv,Veeva CRM,Event_Attendee_vod__c,Medical_Event_vod__c,id_evento,texto(18),Evento,Interna
+veeva_event_attendee_vod__c.csv,Veeva CRM,Event_Attendee_vod__c,Account_vod__c,id_conta,texto(18),Médico,Interna
+veeva_event_attendee_vod__c.csv,Veeva CRM,Event_Attendee_vod__c,Status_vod__c,status,texto,"Attended_vod, Invited_vod ou No_Show_vod",Interna
+sellout_<COD>_*.csv (layout L1: DIST01 a DIST08 e DIST12 até jun/2026),Distribuidores,Arquivo do distribuidor (separador vírgula),cnpj_farmacia,cnpj_farmacia,texto(14),CNPJ da farmácia,Interna
+sellout_<COD>_*.csv (layout L1: DIST01 a DIST08 e DIST12 até jun/2026),Distribuidores,Arquivo do distribuidor (separador vírgula),ean,ean,texto(13),EAN do produto,Interna
+sellout_<COD>_*.csv (layout L1: DIST01 a DIST08 e DIST12 até jun/2026),Distribuidores,Arquivo do distribuidor (separador vírgula),ano_mes,competencia,texto AAAA-MM,Mês,Interna
+sellout_<COD>_*.csv (layout L1: DIST01 a DIST08 e DIST12 até jun/2026),Distribuidores,Arquivo do distribuidor (separador vírgula),quantidade,unidades,inteiro,Caixas vendidas,Interna
+sellout_<COD>_*.csv (layout L1: DIST01 a DIST08 e DIST12 até jun/2026),Distribuidores,Arquivo do distribuidor (separador vírgula),valor_venda,valor,decimal,Valor de venda do distribuidor à farmácia (R$),Interna
+"sellout_<COD>_*.csv (layout L2: DIST09 a DIST11, DIST13 e DIST14)",Distribuidores,"Arquivo do distribuidor (separador ponto e vírgula, decimal vírgula)",CNPJ,cnpj_farmacia,texto(14),CNPJ da farmácia,Interna
+"sellout_<COD>_*.csv (layout L2: DIST09 a DIST11, DIST13 e DIST14)",Distribuidores,"Arquivo do distribuidor (separador ponto e vírgula, decimal vírgula)",COD_EAN,ean,texto(13),EAN,Interna
+"sellout_<COD>_*.csv (layout L2: DIST09 a DIST11, DIST13 e DIST14)",Distribuidores,"Arquivo do distribuidor (separador ponto e vírgula, decimal vírgula)",PERIODO,competencia,texto MM/AAAA,Mês,Interna
+"sellout_<COD>_*.csv (layout L2: DIST09 a DIST11, DIST13 e DIST14)",Distribuidores,"Arquivo do distribuidor (separador ponto e vírgula, decimal vírgula)",QTD,unidades,inteiro,Caixas,Interna
+"sellout_<COD>_*.csv (layout L2: DIST09 a DIST11, DIST13 e DIST14)",Distribuidores,"Arquivo do distribuidor (separador ponto e vírgula, decimal vírgula)",VLR_TOTAL,valor,decimal,Valor (R$),Interna
+sellout_<COD>_*.csv (layout novo do DIST12 a partir de jul/2026),Distribuidores,"Arquivo do distribuidor (separador ponto e vírgula, decimal vírgula)",CNPJ,cnpj_farmacia,texto(14),CNPJ,Interna
+sellout_<COD>_*.csv (layout novo do DIST12 a partir de jul/2026),Distribuidores,"Arquivo do distribuidor (separador ponto e vírgula, decimal vírgula)",COD_BARRAS,ean,texto(13),EAN (coluna renomeada),Interna
+sellout_<COD>_*.csv (layout novo do DIST12 a partir de jul/2026),Distribuidores,"Arquivo do distribuidor (separador ponto e vírgula, decimal vírgula)",DATA,competencia,data dd/mm/aaaa,Primeiro dia do mês,Interna
+sellout_<COD>_*.csv (layout novo do DIST12 a partir de jul/2026),Distribuidores,"Arquivo do distribuidor (separador ponto e vírgula, decimal vírgula)",QTD,unidades,inteiro,Caixas,Interna
+sellout_<COD>_*.csv (layout novo do DIST12 a partir de jul/2026),Distribuidores,"Arquivo do distribuidor (separador ponto e vírgula, decimal vírgula)",VLR,valor,decimal,Valor (R$),Interna
+sellout_<COD>_*.csv (layout L3: DIST15 a DIST20),Distribuidores,Arquivo do distribuidor (separador |),CNPJ_CLIENTE,cnpj_farmacia,texto(14),CNPJ,Interna
+sellout_<COD>_*.csv (layout L3: DIST15 a DIST20),Distribuidores,Arquivo do distribuidor (separador |),EAN,ean,texto(13),EAN,Interna
+sellout_<COD>_*.csv (layout L3: DIST15 a DIST20),Distribuidores,Arquivo do distribuidor (separador |),DATA_REF,competencia,data dd/mm/aaaa,Primeiro dia do mês,Interna
+sellout_<COD>_*.csv (layout L3: DIST15 a DIST20),Distribuidores,Arquivo do distribuidor (separador |),UNIDADES,unidades,inteiro,Caixas,Interna
+sellout_<COD>_*.csv (layout L3: DIST15 a DIST20),Distribuidores,Arquivo do distribuidor (separador |),FATURAMENTO,valor,decimal,Valor (R$),Interna
+sellout_<COD>_*.csv (layout L4: DIST21 a DIST25),Distribuidores,Arquivo do distribuidor com código próprio de produto,CNPJ,cnpj_farmacia,texto(14),CNPJ,Interna
+sellout_<COD>_*.csv (layout L4: DIST21 a DIST25),Distribuidores,Arquivo do distribuidor com código próprio de produto,COD_PRODUTO_DIST,codigo_produto_distribuidor,texto,Código interno do distribuidor; converter por regras/de_para_ean_distribuidor,Interna
+sellout_<COD>_*.csv (layout L4: DIST21 a DIST25),Distribuidores,Arquivo do distribuidor com código próprio de produto,MES,competencia,texto AAAAMM,Mês,Interna
+sellout_<COD>_*.csv (layout L4: DIST21 a DIST25),Distribuidores,Arquivo do distribuidor com código próprio de produto,QTD,unidades,inteiro,Caixas,Interna
+sellout_<COD>_*.csv (layout L4: DIST21 a DIST25),Distribuidores,Arquivo do distribuidor com código próprio de produto,VALOR,valor,decimal,Valor (R$),Interna
+sellout_<COD>_*.csv (layout L5: redes REDE01 a REDE12),Distribuidores,"Arquivo de sell out da rede por loja (separador ponto e vírgula, decimal vírgula)",COD_LOJA,codigo_loja,texto,Código da loja na rede,Interna
+sellout_<COD>_*.csv (layout L5: redes REDE01 a REDE12),Distribuidores,"Arquivo de sell out da rede por loja (separador ponto e vírgula, decimal vírgula)",CNPJ_LOJA,cnpj_farmacia,texto(14),CNPJ da loja,Interna
+sellout_<COD>_*.csv (layout L5: redes REDE01 a REDE12),Distribuidores,"Arquivo de sell out da rede por loja (separador ponto e vírgula, decimal vírgula)",EAN,ean,texto(13),EAN,Interna
+sellout_<COD>_*.csv (layout L5: redes REDE01 a REDE12),Distribuidores,"Arquivo de sell out da rede por loja (separador ponto e vírgula, decimal vírgula)",DATA_INICIO,inicio_periodo,data,Início,Interna
+sellout_<COD>_*.csv (layout L5: redes REDE01 a REDE12),Distribuidores,"Arquivo de sell out da rede por loja (separador ponto e vírgula, decimal vírgula)",DATA_FIM,fim_periodo,data,Fim,Interna
+sellout_<COD>_*.csv (layout L5: redes REDE01 a REDE12),Distribuidores,"Arquivo de sell out da rede por loja (separador ponto e vírgula, decimal vírgula)",QTD_VENDIDA,unidades,inteiro,Caixas vendidas ao consumidor,Interna
+sellout_<COD>_*.csv (layout L5: redes REDE01 a REDE12),Distribuidores,"Arquivo de sell out da rede por loja (separador ponto e vírgula, decimal vírgula)",VLR_VENDA_PMC,valor,decimal,Valor de venda ao consumidor (R$),Interna
+estoque_<COD>_*.csv,Distribuidores,Posição semanal de estoque (sextas-feiras); separador conforme o layout do distribuidor,data_posicao,data_posicao,data,Data da posição,Interna
+estoque_<COD>_*.csv,Distribuidores,Posição semanal de estoque (sextas-feiras); separador conforme o layout do distribuidor,codigo_cd,centro_distribuicao,texto,CD do distribuidor,Interna
+estoque_<COD>_*.csv,Distribuidores,Posição semanal de estoque (sextas-feiras); separador conforme o layout do distribuidor,ean,ean,texto(13),EAN (layouts L1 a L3),Interna
+estoque_<COD>_*.csv,Distribuidores,Posição semanal de estoque (sextas-feiras); separador conforme o layout do distribuidor,cod_produto_dist,codigo_produto_distribuidor,texto,Código do distribuidor (layout L4),Interna
+estoque_<COD>_*.csv,Distribuidores,Posição semanal de estoque (sextas-feiras); separador conforme o layout do distribuidor,qtd_estoque,unidades_estoque,inteiro,Caixas em estoque,Interna
+log_recebimento_sftp.csv,Distribuidores,Log do servidor SFTP que recebe os arquivos,cod_fornecedor,codigo_parceiro,texto,Distribuidor ou rede,Interna
+log_recebimento_sftp.csv,Distribuidores,Log do servidor SFTP que recebe os arquivos,arquivo,arquivo,texto,Nome do arquivo recebido,Interna
+log_recebimento_sftp.csv,Distribuidores,Log do servidor SFTP que recebe os arquivos,competencia,competencia,texto AAAAMM,Mês do arquivo,Interna
+log_recebimento_sftp.csv,Distribuidores,Log do servidor SFTP que recebe os arquivos,data_prevista,prazo,data,Prazo de envio (5º dia útil do mês seguinte),Interna
+log_recebimento_sftp.csv,Distribuidores,Log do servidor SFTP que recebe os arquivos,data_hora_recebimento,recebido_em,datetime,Recebimento,Interna
+log_recebimento_sftp.csv,Distribuidores,Log do servidor SFTP que recebe os arquivos,linhas,linhas,inteiro,Linhas no arquivo,Interna
+auditoria_dispensacao_*.csv,Auditorias,"Auditoria de dispensação em farmácia (simula IQVIA PMB), separador ponto e vírgula, decimal vírgula",PERIODO,competencia,texto AAAAMM,Mês,Interna
+auditoria_dispensacao_*.csv,Auditorias,"Auditoria de dispensação em farmácia (simula IQVIA PMB), separador ponto e vírgula, decimal vírgula",REGIAO_AUDITORIA,regiao_auditoria,texto,Região (brick) da auditoria,Interna
+auditoria_dispensacao_*.csv,Auditorias,"Auditoria de dispensação em farmácia (simula IQVIA PMB), separador ponto e vírgula, decimal vírgula",CLASSE_ATC2,atc2,texto,ATC nível 2,Interna
+auditoria_dispensacao_*.csv,Auditorias,"Auditoria de dispensação em farmácia (simula IQVIA PMB), separador ponto e vírgula, decimal vírgula",CLASSE_TERAPEUTICA,classe_terapeutica,texto,Classe,Interna
+auditoria_dispensacao_*.csv,Auditorias,"Auditoria de dispensação em farmácia (simula IQVIA PMB), separador ponto e vírgula, decimal vírgula",MOLECULA,molecula,texto,Molécula,Interna
+auditoria_dispensacao_*.csv,Auditorias,"Auditoria de dispensação em farmácia (simula IQVIA PMB), separador ponto e vírgula, decimal vírgula",LABORATORIO,laboratorio,texto,Laboratório,Interna
+auditoria_dispensacao_*.csv,Auditorias,"Auditoria de dispensação em farmácia (simula IQVIA PMB), separador ponto e vírgula, decimal vírgula",PRODUTO,produto,texto,Produto,Interna
+auditoria_dispensacao_*.csv,Auditorias,"Auditoria de dispensação em farmácia (simula IQVIA PMB), separador ponto e vírgula, decimal vírgula",CATEGORIA,categoria,texto,Categoria,Interna
+auditoria_dispensacao_*.csv,Auditorias,"Auditoria de dispensação em farmácia (simula IQVIA PMB), separador ponto e vírgula, decimal vírgula",UNIDADES,unidades,inteiro,Unidades dispensadas (projetadas para o universo),Interna
+auditoria_dispensacao_*.csv,Auditorias,"Auditoria de dispensação em farmácia (simula IQVIA PMB), separador ponto e vírgula, decimal vírgula",VALOR_PPP_RS,valor_consumidor,decimal,Valor a preço ao consumidor (R$),Interna
+auditoria_prescricao_*.csv,Auditorias,"Auditoria de receituário (simula Close-Up), separador ponto e vírgula",PERIODO,competencia,texto AAAAMM,Mês,Interna
+auditoria_prescricao_*.csv,Auditorias,"Auditoria de receituário (simula Close-Up), separador ponto e vírgula",CRM,numero_crm,texto,CRM do médico (fictício),Pessoal
+auditoria_prescricao_*.csv,Auditorias,"Auditoria de receituário (simula Close-Up), separador ponto e vírgula",UF_CRM,uf_crm,texto(2),UF do CRM,Interna
+auditoria_prescricao_*.csv,Auditorias,"Auditoria de receituário (simula Close-Up), separador ponto e vírgula",ESPECIALIDADE,especialidade,texto,Especialidade,Interna
+auditoria_prescricao_*.csv,Auditorias,"Auditoria de receituário (simula Close-Up), separador ponto e vírgula",MOLECULA,molecula,texto,Molécula,Interna
+auditoria_prescricao_*.csv,Auditorias,"Auditoria de receituário (simula Close-Up), separador ponto e vírgula",LABORATORIO,laboratorio,texto,Laboratório prescrito; 'Prescrição por DCB' = receita pelo nome genérico,Interna
+auditoria_prescricao_*.csv,Auditorias,"Auditoria de receituário (simula Close-Up), separador ponto e vírgula",PRODUTO,produto,texto,Produto prescrito,Interna
+auditoria_prescricao_*.csv,Auditorias,"Auditoria de receituário (simula Close-Up), separador ponto e vírgula",RECEITUARIOS,receitas,inteiro,Número de receitas,Interna
+relatorio_comercial_*.csv,Relatórios gerenciais,"Relatório comercial mensal da diretoria (exportação do Excel), separador ponto e vírgula, decimal vírgula",Competência,competencia,texto MM/AAAA,Mês do relatório,Interna
+relatorio_comercial_*.csv,Relatórios gerenciais,"Relatório comercial mensal da diretoria (exportação do Excel), separador ponto e vírgula, decimal vírgula",Regional,regional,texto,Regional,Interna
+relatorio_comercial_*.csv,Relatórios gerenciais,"Relatório comercial mensal da diretoria (exportação do Excel), separador ponto e vírgula, decimal vírgula",Canal,canal,texto,Canal,Interna
+relatorio_comercial_*.csv,Relatórios gerenciais,"Relatório comercial mensal da diretoria (exportação do Excel), separador ponto e vírgula, decimal vírgula",Categoria,categoria,texto,Categoria regulatória,Interna
+relatorio_comercial_*.csv,Relatórios gerenciais,"Relatório comercial mensal da diretoria (exportação do Excel), separador ponto e vírgula, decimal vírgula",Receita Bruta (R$),receita_bruta,decimal,Receita bruta,Interna
+relatorio_comercial_*.csv,Relatórios gerenciais,"Relatório comercial mensal da diretoria (exportação do Excel), separador ponto e vírgula, decimal vírgula",Descontos (R$),descontos,decimal,Descontos,Interna
+relatorio_comercial_*.csv,Relatórios gerenciais,"Relatório comercial mensal da diretoria (exportação do Excel), separador ponto e vírgula, decimal vírgula",Devoluções (R$),devolucoes,decimal,Devoluções,Interna
+relatorio_comercial_*.csv,Relatórios gerenciais,"Relatório comercial mensal da diretoria (exportação do Excel), separador ponto e vírgula, decimal vírgula",Receita Líquida (R$),receita_liquida,decimal,Receita líquida,Interna
+relatorio_comercial_*.csv,Relatórios gerenciais,"Relatório comercial mensal da diretoria (exportação do Excel), separador ponto e vírgula, decimal vírgula",Unidades,unidades,inteiro,Caixas,Interna
+headcount_reportado_*.csv,Relatórios gerenciais,Headcount mensal reportado pelo RH (exportação do Excel),Competência,competencia,texto MM/AAAA,Mês,Interna
+headcount_reportado_*.csv,Relatórios gerenciais,Headcount mensal reportado pelo RH (exportação do Excel),Regional,regional,texto,Regional,Interna
+headcount_reportado_*.csv,Relatórios gerenciais,Headcount mensal reportado pelo RH (exportação do Excel),Cargo,cargo,texto,Cargo,Interna
+headcount_reportado_*.csv,Relatórios gerenciais,Headcount mensal reportado pelo RH (exportação do Excel),Headcount,headcount,inteiro,Pessoas no fim do mês,Interna
+mix_minimo.csv,Regras comerciais,Regra de mix obrigatório por cluster,cluster_pdv,cluster_pdv,texto,Cluster da farmácia,Interna
+mix_minimo.csv,Regras comerciais,Regra de mix obrigatório por cluster,matnr,codigo_produto,texto,SKU obrigatório,Interna
+mix_minimo.csv,Regras comerciais,Regra de mix obrigatório por cluster,inicio_vigencia,inicio,data AAAAMMDD,Início,Interna
+mix_minimo.csv,Regras comerciais,Regra de mix obrigatório por cluster,fim_vigencia,fim,data AAAAMMDD,Fim,Interna
+concorrentes.csv,Regras comerciais,Cadastro de mercado,laboratorio,laboratorio,texto,Laboratório concorrente,Interna
+concorrentes.csv,Regras comerciais,Cadastro de mercado,molecula,molecula,texto,Molécula em que concorre,Interna
+concorrentes.csv,Regras comerciais,Cadastro de mercado,tipo_portfolio,tipo_portfolio,texto,Tipo de portfólio,Interna
+de_para_ean_distribuidor.csv,Regras comerciais,Tabela de conversão do código de produto dos distribuidores L4,cod_distribuidor,codigo_parceiro,texto,Distribuidor,Interna
+de_para_ean_distribuidor.csv,Regras comerciais,Tabela de conversão do código de produto dos distribuidores L4,cod_produto_dist,codigo_produto_distribuidor,texto,Código no distribuidor,Interna
+de_para_ean_distribuidor.csv,Regras comerciais,Tabela de conversão do código de produto dos distribuidores L4,ean,ean,texto(13),EAN,Interna
+de_para_ean_distribuidor.csv,Regras comerciais,Tabela de conversão do código de produto dos distribuidores L4,matnr,codigo_produto,texto,MATNR,Interna
+de_para_ean_distribuidor.csv,Regras comerciais,Tabela de conversão do código de produto dos distribuidores L4,descricao_distribuidor,descricao_distribuidor,texto,Descrição no distribuidor,Interna

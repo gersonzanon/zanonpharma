@@ -1,0 +1,14 @@
+# Copie este arquivo para %USERPROFILE%\.dbt\profiles.yml e troque host e http_path
+# (SQL Warehouses -> Serverless Starter Warehouse -> Connection details).
+# auth_type: oauth abre o navegador para você entrar com a conta Databricks: não precisa de token.
+zanonpharma_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: databricks
+      host: dbc-xxxxxxxx-xxxx.cloud.databricks.com      # Server hostname
+      http_path: /sql/1.0/warehouses/xxxxxxxxxxxxxxxx  # HTTP path
+      auth_type: oauth
+      catalog: zanonpharma
+      schema: dbt_teste
+      threads: 2
