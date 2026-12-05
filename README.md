@@ -39,3 +39,7 @@ Dados 100% sintéticos no layout dos sistemas de origem: SAP S/4HANA e SAP BPC, 
 
 ## Status
 Dados gerados em 26/11/2026. Labs concluídos: 1 (26/11/2026), 2 (30/11/2026), 3 (01/12/2026), 4 (01/12/2026) e 5 (02/12/2026). Próximo passo: Lab 5A (Git, Pull Requests e CI/CD) e, depois, Lab 6 (gold e dicionários).
+
+## Como este repositório é versionado
+
+Mudanças são feitas em uma branch, revisadas em Pull Request e só então vão para a `main`.
