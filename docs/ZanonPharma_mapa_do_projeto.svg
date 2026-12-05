@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="seta" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2E5A88"/></marker></defs>
+<rect x="0" y="0" width="1920" height="1080" rx="0" ry="0" fill="#F7F9FC" stroke="#F7F9FC" stroke-width="1.5"/>
+<rect x="0" y="0" width="1920" height="128" rx="0" ry="0" fill="#1F3A5F" stroke="#1F3A5F" stroke-width="1.5"/>
+<text x="48" y="58" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="36" fill="#FFFFFF" font-weight="bold" text-anchor="start" >ZanonPharma · Inteligência Comercial, CRM, FP&amp;A e People com Agentes de IA</text>
+<text x="48" y="98" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="21" fill="#D6E4F2" font-weight="normal" text-anchor="start" >Uma base certificada para todas as áreas: o número vem da regra; a IA investiga, explica e escreve.</text>
+<text x="1872" y="58" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="22" fill="#FFFFFF" font-weight="bold" text-anchor="end" >Gerson Zanon</text>
+<text x="1872" y="90" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" fill="#D6E4F2" font-weight="normal" text-anchor="end" >Especialista em Dados, Analytics e Inteligência de Negócio</text>
+<text x="40" y="172" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="17" fill="#2E5A88" font-weight="bold" text-anchor="start" letter-spacing="1.5">1 · FONTES</text>
+<line x1="40" y1="182" x2="420" y2="182" stroke="#2E5A88" stroke-width="2"/>
+<text x="470" y="172" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="17" fill="#2E5A88" font-weight="bold" text-anchor="start" letter-spacing="1.5">2 · PLATAFORMA DE DADOS</text>
+<line x1="470" y1="182" x2="1270" y2="182" stroke="#2E5A88" stroke-width="2"/>
+<text x="1320" y="172" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="17" fill="#2E5A88" font-weight="bold" text-anchor="start" letter-spacing="1.5">3 · CONSUMO POR ÁREA</text>
+<line x1="1320" y1="182" x2="1880" y2="182" stroke="#2E5A88" stroke-width="2"/>
+<rect x="40" y="200" width="380" height="104" rx="12" ry="12" fill="#FFFFFF" stroke="#B7C3D0" stroke-width="1.5"/>
+<rect x="40" y="200" width="8" height="104" rx="4" fill="#1F3A5F"/>
+<text x="64" y="232" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" fill="#1F3A5F" font-weight="bold" text-anchor="start" >SAP S/4HANA + BPC</text>
+<text x="64" y="258.0" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#1E2A36" font-weight="normal" text-anchor="start" >Pedidos, faturamento, contabilidade, verbas,</text>
+<text x="64" y="277.8" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#1E2A36" font-weight="normal" text-anchor="start" >meta e orçamento</text>
+<text x="404" y="232" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#5B6B7B" font-weight="bold" text-anchor="end" >3,4 mi linhas</text>
+<rect x="40" y="318" width="380" height="104" rx="12" ry="12" fill="#FFFFFF" stroke="#B7C3D0" stroke-width="1.5"/>
+<rect x="40" y="318" width="8" height="104" rx="4" fill="#1F3A5F"/>
+<text x="64" y="350" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" fill="#1F3A5F" font-weight="bold" text-anchor="start" >Workday</text>
+<text x="64" y="376.0" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#1E2A36" font-weight="normal" text-anchor="start" >Colaboradores, vagas, desempenho e clima</text>
+<text x="404" y="350" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#5B6B7B" font-weight="bold" text-anchor="end" >7,5 mil linhas</text>
+<rect x="40" y="436" width="380" height="104" rx="12" ry="12" fill="#FFFFFF" stroke="#B7C3D0" stroke-width="1.5"/>
+<rect x="40" y="436" width="8" height="104" rx="4" fill="#1F3A5F"/>
+<text x="64" y="468" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" fill="#1F3A5F" font-weight="bold" text-anchor="start" >Veeva CRM</text>
+<text x="64" y="494.0" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#1E2A36" font-weight="normal" text-anchor="start" >Médicos, farmácias, visitas, amostras e</text>
+<text x="64" y="513.8" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#1E2A36" font-weight="normal" text-anchor="start" >campanhas</text>
+<text x="404" y="468" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#5B6B7B" font-weight="bold" text-anchor="end" >2,5 mi linhas</text>
+<rect x="40" y="554" width="380" height="104" rx="12" ry="12" fill="#FFFFFF" stroke="#B7C3D0" stroke-width="1.5"/>
+<rect x="40" y="554" width="8" height="104" rx="4" fill="#1F3A5F"/>
+<text x="64" y="586" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" fill="#1F3A5F" font-weight="bold" text-anchor="start" >Distribuidores e redes</text>
+<text x="64" y="612.0" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#1E2A36" font-weight="normal" text-anchor="start" >Sell out e estoque de 37 parceiros, em 5</text>
+<text x="64" y="631.8" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#1E2A36" font-weight="normal" text-anchor="start" >layouts</text>
+<text x="404" y="586" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#5B6B7B" font-weight="bold" text-anchor="end" >5,6 mi linhas</text>
+<rect x="40" y="672" width="380" height="104" rx="12" ry="12" fill="#FFFFFF" stroke="#B7C3D0" stroke-width="1.5"/>
+<rect x="40" y="672" width="8" height="104" rx="4" fill="#1F3A5F"/>
+<text x="64" y="704" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" fill="#1F3A5F" font-weight="bold" text-anchor="start" >Auditorias de mercado</text>
+<text x="64" y="730.0" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#1E2A36" font-weight="normal" text-anchor="start" >Dispensação em farmácia e prescrição médica</text>
+<text x="404" y="704" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#5B6B7B" font-weight="bold" text-anchor="end" >2,8 mi linhas</text>
+<rect x="470" y="200" width="800" height="576" rx="16" ry="16" fill="#FFFFFF" stroke="#2E5A88" stroke-width="2"/>
+<text x="494" y="236" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="22" fill="#1F3A5F" font-weight="bold" text-anchor="start" >Databricks Free · Unity Catalog</text>
+<text x="1246" y="236" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#5B6B7B" font-weight="normal" text-anchor="end" >catálogo zanonpharma</text>
+<rect x="494" y="260" width="172" height="200" rx="12" ry="12" fill="#EAF1F8" stroke="#EAF1F8" stroke-width="0"/>
+<text x="580.0" y="296" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="21" fill="#1F3A5F" font-weight="bold" text-anchor="middle" >Landing</text>
+<text x="580.0" y="330" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="middle" >29 zips → 3.322 CSVs;</text>
+<text x="580.0" y="349" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="middle" >conferência pelo</text>
+<text x="580.0" y="368" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="middle" >manifesto (SHA-256)</text>
+<line x1="667" y1="360" x2="680" y2="360" stroke="#2E5A88" stroke-width="2.5" marker-end="url(#seta)"/>
+<rect x="545.43" y="414" width="69.14" height="28" rx="15" ry="15" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="580.0" y="432.68" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13" fill="#2E5A88" font-weight="bold" text-anchor="middle" >Volumes</text>
+<rect x="681" y="260" width="172" height="200" rx="12" ry="12" fill="#EAF1F8" stroke="#EAF1F8" stroke-width="0"/>
+<text x="767.0" y="296" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="21" fill="#1F3A5F" font-weight="bold" text-anchor="middle" >Bronze</text>
+<text x="767.0" y="330" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="middle" >Auto Loader, schema</text>
+<text x="767.0" y="349" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="middle" >explícito e</text>
+<text x="767.0" y="368" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="middle" >quarentena de layout</text>
+<line x1="854" y1="360" x2="867" y2="360" stroke="#2E5A88" stroke-width="2.5" marker-end="url(#seta)"/>
+<rect x="718.39" y="414" width="97.22" height="28" rx="15" ry="15" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="767.0" y="432.68" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13" fill="#2E5A88" font-weight="bold" text-anchor="middle" >Auto Loader</text>
+<rect x="868" y="260" width="172" height="200" rx="12" ry="12" fill="#EAF1F8" stroke="#EAF1F8" stroke-width="0"/>
+<text x="954.0" y="296" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="21" fill="#1F3A5F" font-weight="bold" text-anchor="middle" >Silver</text>
+<text x="954.0" y="330" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="middle" >Expectations, SCD2 e</text>
+<text x="954.0" y="349" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="middle" >tradução SAP, Workday</text>
+<text x="954.0" y="368" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="middle" >e Veeva</text>
+<line x1="1041" y1="360" x2="1054" y2="360" stroke="#2E5A88" stroke-width="2.5" marker-end="url(#seta)"/>
+<rect x="915.92" y="414" width="76.16" height="28" rx="15" ry="15" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="954.0" y="432.68" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13" fill="#2E5A88" font-weight="bold" text-anchor="middle" >Lakeflow</text>
+<rect x="1055" y="260" width="172" height="200" rx="12" ry="12" fill="#DCE8F4" stroke="#DCE8F4" stroke-width="0"/>
+<text x="1141.0" y="296" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="21" fill="#1F3A5F" font-weight="bold" text-anchor="middle" >Gold</text>
+<text x="1141.0" y="330" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="middle" >Modelo dimensional e</text>
+<text x="1141.0" y="349" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="middle" >dicionário de</text>
+<text x="1141.0" y="368" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="middle" >métricas</text>
+<rect x="1085.37" y="414" width="111.26" height="28" rx="15" ry="15" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="1141.0" y="432.68" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13" fill="#2E5A88" font-weight="bold" text-anchor="middle" >SQL Warehouse</text>
+<rect x="494" y="482" width="240" height="132" rx="12" ry="12" fill="#E3F3F1" stroke="#E3F3F1" stroke-width="0"/>
+<text x="512" y="514" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="18" fill="#1B7F79" font-weight="bold" text-anchor="start" >Governança</text>
+<text x="512" y="542.0" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="start" >LGPD com máscara e filtro por</text>
+<text x="512" y="560.48" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="start" >regional, linhagem, tags, Jobs</text>
+<text x="512" y="578.96" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="start" >e monitoramento</text>
+<rect x="750" y="482" width="240" height="132" rx="12" ry="12" fill="#E3F3F1" stroke="#E3F3F1" stroke-width="0"/>
+<text x="768" y="514" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="18" fill="#1B7F79" font-weight="bold" text-anchor="start" >IA e MLflow</text>
+<text x="768" y="542.0" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="start" >Modelos servidos pelo</text>
+<text x="768" y="560.48" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="start" >Databricks, previsão de</text>
+<text x="768" y="578.96" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="start" >demanda, RAG, rastreio e</text>
+<text x="768" y="597.44" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="start" >avaliação</text>
+<rect x="1006" y="482" width="240" height="132" rx="12" ry="12" fill="#FBF1DF" stroke="#FBF1DF" stroke-width="0"/>
+<text x="1024" y="514" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="18" fill="#C98A1B" font-weight="bold" text-anchor="start" >Qualidade com gabarito</text>
+<text x="1024" y="542.0" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="start" >31 problemas e histórias</text>
+<text x="1024" y="560.48" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="start" >plantados para provar que</text>
+<text x="1024" y="578.96" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1E2A36" font-weight="normal" text-anchor="start" >regras e agentes acertam</text>
+<rect x="494" y="636" width="752" height="116" rx="12" ry="12" fill="#F3F6FA" stroke="#F3F6FA" stroke-width="0"/>
+<text x="512" y="666" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" fill="#1F3A5F" font-weight="bold" text-anchor="start" >Schemas</text>
+<rect x="512" y="682" width="76.92" height="30" rx="15" ry="15" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="550.46" y="702.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#2E5A88" font-weight="bold" text-anchor="middle" >landing</text>
+<rect x="598.92" y="682" width="69.36" height="30" rx="15" ry="15" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="633.5999999999999" y="702.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#2E5A88" font-weight="bold" text-anchor="middle" >bronze</text>
+<rect x="678.28" y="682" width="69.36" height="30" rx="15" ry="15" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="712.9599999999999" y="702.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#2E5A88" font-weight="bold" text-anchor="middle" >silver</text>
+<rect x="757.64" y="682" width="54.24" height="30" rx="15" ry="15" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="784.76" y="702.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#2E5A88" font-weight="bold" text-anchor="middle" >gold</text>
+<rect x="821.88" y="682" width="46.68" height="30" rx="15" ry="15" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="845.22" y="702.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#2E5A88" font-weight="bold" text-anchor="middle" >crm</text>
+<rect x="878.56" y="682" width="69.36" height="30" rx="15" ry="15" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="913.2399999999999" y="702.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#2E5A88" font-weight="bold" text-anchor="middle" >people</text>
+<rect x="957.92" y="682" width="54.24" height="30" rx="15" ry="15" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="985.04" y="702.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#2E5A88" font-weight="bold" text-anchor="middle" >meta</text>
+<rect x="1022.16" y="682" width="69.36" height="30" rx="15" ry="15" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="1056.84" y="702.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#2E5A88" font-weight="bold" text-anchor="middle" >agents</text>
+<text x="512" y="740" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#5B6B7B" font-weight="normal" text-anchor="start" >Agentes só acessam o schema agents, por funções SQL autorizadas</text>
+<rect x="1320" y="200" width="560" height="112" rx="12" ry="12" fill="#FFFFFF" stroke="#B7C3D0" stroke-width="1.5"/>
+<rect x="1320" y="200" width="8" height="112" rx="4" fill="#2E5A88"/>
+<text x="1344" y="232" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" fill="#1F3A5F" font-weight="bold" text-anchor="start" >Comercial</text>
+<text x="1344" y="260.0" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#1E2A36" font-weight="normal" text-anchor="start" >Sell In vs Meta, sell out e estoque, share, prescrição, Mix Mínimo,</text>
+<text x="1344" y="279.8" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#1E2A36" font-weight="normal" text-anchor="start" >Top 5, Não Venda, previsão</text>
+<rect x="1320" y="326" width="560" height="112" rx="12" ry="12" fill="#FFFFFF" stroke="#B7C3D0" stroke-width="1.5"/>
+<rect x="1320" y="326" width="8" height="112" rx="4" fill="#2E5A88"/>
+<text x="1344" y="358" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" fill="#1F3A5F" font-weight="bold" text-anchor="start" >CRM</text>
+<text x="1344" y="386.0" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#1E2A36" font-weight="normal" text-anchor="start" >Customer 360 de farmácias e médicos, RFM, audiências self-service,</text>
+<text x="1344" y="405.8" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#1E2A36" font-weight="normal" text-anchor="start" >uplift com grupo de controle</text>
+<rect x="1320" y="452" width="560" height="112" rx="12" ry="12" fill="#FFFFFF" stroke="#B7C3D0" stroke-width="1.5"/>
+<rect x="1320" y="452" width="8" height="112" rx="4" fill="#2E5A88"/>
+<text x="1344" y="484" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" fill="#1F3A5F" font-weight="bold" text-anchor="start" >FP&amp;A</text>
+<text x="1344" y="512.0" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#1E2A36" font-weight="normal" text-anchor="start" >Fechamento, reconciliação ERP × contábil × relatório, verbas e</text>
+<text x="1344" y="531.8" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#1E2A36" font-weight="normal" text-anchor="start" >rebates, ponte de variação</text>
+<rect x="1320" y="578" width="560" height="112" rx="12" ry="12" fill="#FFFFFF" stroke="#B7C3D0" stroke-width="1.5"/>
+<rect x="1320" y="578" width="8" height="112" rx="4" fill="#2E5A88"/>
+<text x="1344" y="610" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="20" fill="#1F3A5F" font-weight="bold" text-anchor="start" >People</text>
+<text x="1344" y="638.0" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#1E2A36" font-weight="normal" text-anchor="start" >Turnover da força de campo e o efeito dos setores vagos nas vendas</text>
+<text x="1320" y="724" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#5B6B7B" font-weight="bold" text-anchor="start" >Entregue em</text>
+<rect x="1320" y="738" width="84.48" height="30" rx="15" ry="15" fill="#1F3A5F" stroke="#1F3A5F" stroke-width="0"/>
+<text x="1362.24" y="758.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Power BI</text>
+<rect x="1414.48" y="738" width="61.800000000000004" height="30" rx="15" ry="15" fill="#1F3A5F" stroke="#1F3A5F" stroke-width="0"/>
+<text x="1445.38" y="758.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Genie</text>
+<rect x="1486.28" y="738" width="152.52" height="30" rx="15" ry="15" fill="#1F3A5F" stroke="#1F3A5F" stroke-width="0"/>
+<text x="1562.54" y="758.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Lakeflow Designer</text>
+<rect x="1648.8" y="738" width="144.96" height="30" rx="15" ry="15" fill="#1F3A5F" stroke="#1F3A5F" stroke-width="0"/>
+<text x="1721.28" y="758.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Dashboards AI/BI</text>
+<line x1="424" y1="488.0" x2="466" y2="488.0" stroke="#2E5A88" stroke-width="3" marker-end="url(#seta)"/>
+<line x1="1274" y1="360" x2="1316" y2="360" stroke="#2E5A88" stroke-width="3" marker-end="url(#seta)"/>
+<rect x="40" y="800" width="1840" height="150" rx="16" ry="16" fill="#FFFFFF" stroke="#2E5A88" stroke-width="2"/>
+<text x="64" y="838" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="22" fill="#1F3A5F" font-weight="bold" text-anchor="start" >9 agentes de IA</text>
+<text x="64" y="866" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="15" fill="#5B6B7B" font-weight="normal" text-anchor="start" >com humano no circuito</text>
+<rect x="300" y="818" width="190.32000000000002" height="30" rx="15" ry="15" fill="#EAF1F8" stroke="#EAF1F8" stroke-width="0"/>
+<text x="395.16" y="838.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1F3A5F" font-weight="bold" text-anchor="middle" >A1 Monitor da ingestão</text>
+<rect x="500.32000000000005" y="818" width="167.64000000000001" height="30" rx="15" ry="15" fill="#EAF1F8" stroke="#EAF1F8" stroke-width="0"/>
+<text x="584.1400000000001" y="838.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1F3A5F" font-weight="bold" text-anchor="middle" >A2 Analista de meta</text>
+<rect x="677.96" y="818" width="197.88000000000002" height="30" rx="15" ry="15" fill="#EAF1F8" stroke="#EAF1F8" stroke-width="0"/>
+<text x="776.9000000000001" y="838.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1F3A5F" font-weight="bold" text-anchor="middle" >A3 Preparação de visita</text>
+<rect x="885.84" y="818" width="258.36" height="30" rx="15" ry="15" fill="#EAF1F8" stroke="#EAF1F8" stroke-width="0"/>
+<text x="1015.02" y="838.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1F3A5F" font-weight="bold" text-anchor="middle" >A4 Assistente da força de campo</text>
+<rect x="1154.2" y="818" width="160.08" height="30" rx="15" ry="15" fill="#EAF1F8" stroke="#EAF1F8" stroke-width="0"/>
+<text x="1234.24" y="838.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1F3A5F" font-weight="bold" text-anchor="middle" >A5 QA de audiência</text>
+<rect x="1324.28" y="818" width="144.96" height="30" rx="15" ry="15" fill="#EAF1F8" stroke="#EAF1F8" stroke-width="0"/>
+<text x="1396.76" y="838.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1F3A5F" font-weight="bold" text-anchor="middle" >A6 Reconciliação</text>
+<rect x="1479.24" y="818" width="92.04" height="30" rx="15" ry="15" fill="#EAF1F8" stroke="#EAF1F8" stroke-width="0"/>
+<text x="1525.26" y="838.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1F3A5F" font-weight="bold" text-anchor="middle" >A7 Verbas</text>
+<rect x="1581.28" y="818" width="197.88000000000002" height="30" rx="15" ry="15" fill="#EAF1F8" stroke="#EAF1F8" stroke-width="0"/>
+<text x="1680.22" y="838.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1F3A5F" font-weight="bold" text-anchor="middle" >A8 Comentário executivo</text>
+<rect x="300" y="858" width="197.88000000000002" height="30" rx="15" ry="15" fill="#EAF1F8" stroke="#EAF1F8" stroke-width="0"/>
+<text x="398.94" y="878.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1F3A5F" font-weight="bold" text-anchor="middle" >A9 Comentário de People</text>
+<rect x="300" y="906" width="235.68" height="30" rx="15" ry="15" fill="#E3F3F1" stroke="#E3F3F1" stroke-width="0"/>
+<text x="417.84000000000003" y="926.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1B7F79" font-weight="bold" text-anchor="middle" >✓ Só ferramentas autorizadas</text>
+<rect x="545.6800000000001" y="906" width="182.76000000000002" height="30" rx="15" ry="15" fill="#E3F3F1" stroke="#E3F3F1" stroke-width="0"/>
+<text x="637.0600000000001" y="926.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1B7F79" font-weight="bold" text-anchor="middle" >✓ Número fiel ao dado</text>
+<rect x="738.44" y="906" width="137.4" height="30" rx="15" ry="15" fill="#E3F3F1" stroke="#E3F3F1" stroke-width="0"/>
+<text x="807.1400000000001" y="926.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1B7F79" font-weight="bold" text-anchor="middle" >✓ Humano aprova</text>
+<rect x="885.84" y="906" width="205.44" height="30" rx="15" ry="15" fill="#E3F3F1" stroke="#E3F3F1" stroke-width="0"/>
+<text x="988.5600000000001" y="926.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1B7F79" font-weight="bold" text-anchor="middle" >✓ Trilha de cada chamada</text>
+<rect x="1101.28" y="906" width="243.24" height="30" rx="15" ry="15" fill="#E3F3F1" stroke="#E3F3F1" stroke-width="0"/>
+<text x="1222.9" y="926.04" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="14" fill="#1B7F79" font-weight="bold" text-anchor="middle" >✓ Avaliação contra o gabarito</text>
+<text x="224.0" y="1010" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="34" fill="#1F3A5F" font-weight="bold" text-anchor="middle" >3.322</text>
+<text x="224.0" y="1038" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" fill="#5B6B7B" font-weight="normal" text-anchor="middle" >arquivos CSV</text>
+<text x="592.0" y="1010" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="34" fill="#1F3A5F" font-weight="bold" text-anchor="middle" >14,3 mi</text>
+<text x="592.0" y="1038" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" fill="#5B6B7B" font-weight="normal" text-anchor="middle" >linhas</text>
+<line x1="408.0" y1="980" x2="408.0" y2="1046" stroke="#B7C3D0" stroke-width="1.5"/>
+<text x="960.0" y="1010" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="34" fill="#1F3A5F" font-weight="bold" text-anchor="middle" >36</text>
+<text x="960.0" y="1038" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" fill="#5B6B7B" font-weight="normal" text-anchor="middle" >meses de dados</text>
+<line x1="776.0" y1="980" x2="776.0" y2="1046" stroke="#B7C3D0" stroke-width="1.5"/>
+<text x="1328.0" y="1010" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="34" fill="#1F3A5F" font-weight="bold" text-anchor="middle" >31</text>
+<text x="1328.0" y="1038" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" fill="#5B6B7B" font-weight="normal" text-anchor="middle" >histórias plantadas</text>
+<line x1="1144.0" y1="980" x2="1144.0" y2="1046" stroke="#B7C3D0" stroke-width="1.5"/>
+<text x="1696.0" y="1010" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="34" fill="#1F3A5F" font-weight="bold" text-anchor="middle" >44</text>
+<text x="1696.0" y="1038" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16" fill="#5B6B7B" font-weight="normal" text-anchor="middle" >labs em 9 etapas</text>
+<line x1="1512.0" y1="980" x2="1512.0" y2="1046" stroke="#B7C3D0" stroke-width="1.5"/>
+<text x="1880" y="1070" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="13" fill="#5B6B7B" font-weight="normal" text-anchor="end" >Empresa fictícia e dados 100% sintéticos, no layout dos sistemas de origem.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyOWQyMGUxZi05MjJhLTQ1YzItYThhNS1jY2RkMGE3MWQ2NjIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOOqadlujv/KVYJJReYx43kAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0Y2JiODMwZS01NzcwLTQ2MGEtOWQ0NC1kYjQ0ZTFjYWIwNTJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoR+Duzj9kv5MLSa3nufrgRgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggnw96RZ1mMEgU8dZ2ub9wAW5uHuaT1Tk7ZXV/3IdF+rGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEEy+A/NWSMSTj/Q2snWqFoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHMHH+HvCh74dl9PvNX6kV2uM0CYOd09Y1+TmNousDfcZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GXHjZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjI5ZDIwZTFmLTkyMmEtNDVjMi1hOGE1LWNjZGQwYTcxZDY2Mi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjA5MWJhMWZhLTEyNzItNDY2NC1iY2NiLTBlYTQ2OWY0YzU4Y3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCfD3pFnWYwSBTx1na5v3ABbm4e5pPVOTtldX/ch0X6saJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggnXeojNABkHP2iumnqCj/XQF7uCJt0QG8zRFtoH4nPsaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggrwJhOllILzQY9HlFOyaxegCfvNbK9DfXhktCJs/oD7x0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMmSK0TFjJQ5Mj/miaeq97qO/ua5ghs/fhp8CbSooSVTgCsK21Mf19Ph8Hh58j/Jy1miHD7buOq0wuAMVEKv6D8=</c2pa:manifest></metadata></svg>
