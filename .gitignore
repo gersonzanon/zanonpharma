@@ -1,0 +1,13 @@
+# dados e pacotes
+zips/
+dados/
+*.zip
+*.pbix
+# credenciais
+.env
+*.token
+.databrickscfg
+profiles.yml
+# bundle e Python
+.databricks/
+__pycache__/
